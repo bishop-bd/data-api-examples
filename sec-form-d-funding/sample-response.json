@@ -1,0 +1,138 @@
+{
+  "count": 2,
+  "limit": 2,
+  "offset": 0,
+  "hasMore": true,
+  "truncated": false,
+  "filters": {
+    "q": "AI",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-24",
+    "state": [],
+    "industry": [],
+    "city": null,
+    "company": null,
+    "excludePooledFunds": true,
+    "includeAmendments": false,
+    "minOfferingAmount": null,
+    "minAmountSold": null
+  },
+  "stats": {
+    "filingsExamined": 8,
+    "parseErrors": 0
+  },
+  "results": [
+    {
+      "accessionNumber": "0002147318-26-000002",
+      "formType": "D",
+      "filedDate": "2026-12-22",
+      "cik": "0002147318",
+      "companyName": "TrayVerify AI, Inc.",
+      "entityType": "Corporation",
+      "jurisdictionOfIncorporation": "DELAWARE",
+      "yearOfIncorporation": 2025,
+      "street": "222 WOODLAWN ROAD",
+      "city": "BALTIMORE",
+      "state": "MD",
+      "stateDescription": "MARYLAND",
+      "zip": "21210",
+      "phone": "(708) 762-9729",
+      "industry": "Other Technology",
+      "revenueRange": "Decline to Disclose",
+      "totalOfferingAmount": 3000000,
+      "offeringIsIndefinite": false,
+      "totalAmountSold": 275000,
+      "totalRemaining": 2725000,
+      "minimumInvestment": 0,
+      "investorCount": 2,
+      "dateOfFirstSale": "2026-12-15",
+      "isAmendment": false,
+      "securityTypes": [
+        "Other"
+      ],
+      "exemptions": [
+        "06b"
+      ],
+      "relatedPersons": [
+        {
+          "name": "Robert Wray",
+          "roles": [
+            "Executive Officer",
+            "Director"
+          ],
+          "title": null,
+          "city": "Baltimore",
+          "state": "MD"
+        },
+        {
+          "name": "Richard M. Valway II",
+          "roles": [
+            "Executive Officer",
+            "Director"
+          ],
+          "title": null,
+          "city": "Baltimore",
+          "state": "MD"
+        }
+      ],
+      "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2147318/000214731826000002/0002147318-26-000002-index.htm",
+      "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2147318/000214731826000002/primary_doc.xml"
+    },
+    {
+      "accessionNumber": "0002167175-26-000001",
+      "formType": "D",
+      "filedDate": "2026-12-17",
+      "cik": "0002167175",
+      "companyName": "Silverside AI LLC",
+      "entityType": "Limited Liability Company",
+      "jurisdictionOfIncorporation": "DELAWARE",
+      "yearOfIncorporation": 2024,
+      "street": "2265 BATTERY STREET, 4TH FLOOR",
+      "city": "SAN FRANCISCO",
+      "state": "CA",
+      "stateDescription": "CALIFORNIA",
+      "zip": "94111",
+      "phone": "925-963-7467",
+      "industry": "Other",
+      "revenueRange": "Decline to Disclose",
+      "totalOfferingAmount": 3000000,
+      "offeringIsIndefinite": false,
+      "totalAmountSold": 1555000,
+      "totalRemaining": 1445000,
+      "minimumInvestment": 1,
+      "investorCount": 13,
+      "dateOfFirstSale": "2026-09-22",
+      "isAmendment": false,
+      "securityTypes": [
+        "Other"
+      ],
+      "exemptions": [
+        "06b"
+      ],
+      "relatedPersons": [
+        {
+          "name": "Andrew O'Dell",
+          "roles": [
+            "Executive Officer",
+            "Director"
+          ],
+          "title": null,
+          "city": "San Francisco",
+          "state": "CA"
+        },
+        {
+          "name": "Paulo Jorge Caldas Pereira Jr.",
+          "roles": [
+            "Executive Officer",
+            "Director"
+          ],
+          "title": null,
+          "city": "San Francisco",
+          "state": "CA"
+        }
+      ],
+      "filingIndexUrl": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/0002167175-26-000001-index.htm",
+      "xmlUrl": "https://www.sec.gov/Archives/edgar/data/2167175/000216717526000001/primary_doc.xml"
+    }
+  ]
+}

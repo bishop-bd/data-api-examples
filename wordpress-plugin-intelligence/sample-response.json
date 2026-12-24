@@ -1,0 +1,63 @@
+{
+  "result": {
+    "slug": "akismet",
+    "name": "Akismet Anti-spam: Spam Protection",
+    "url": "https://wordpress.org/plugins/akismet/",
+    "version": "5.7.2",
+    "author": "Automattic",
+    "authorProfile": "https://profiles.wordpress.org/automattic/",
+    "activeInstalls": 5000000,
+    "downloads": null,
+    "ratingStars": 4.7,
+    "numRatings": 1187,
+    "supportThreads": 1,
+    "supportThreadsResolved": 1,
+    "supportResolutionRate": 1,
+    "lastUpdated": "2026-12-08T11:33:00Z",
+    "daysSinceUpdate": 16,
+    "added": "2005-10-20",
+    "testedUpToWp": "7.2",
+    "requiresWp": "5.8",
+    "requiresPhp": "7.2",
+    "homepage": "https://akismet.com/",
+    "shortDescription": "",
+    "tags": [
+      "anti-spam",
+      "antispam",
+      "comments",
+      "contact form",
+      "spam"
+    ],
+    "downloadLink": "https://downloads.wordpress.org/plugin/akismet.5.7.2.zip",
+    "checkedAt": "2026-12-24T12:23:48.520Z",
+    "ratingBreakdown": {
+      "1": 57,
+      "2": 12,
+      "3": 16,
+      "4": 67,
+      "5": 1035
+    },
+    "contributors": [
+      "matt",
+      "ryan",
+      "andy",
+      "mdawaffe",
+      "tellyworth",
+      "josephscott",
+      "lessbloat",
+      "eoigal",
+      "cfinke",
+      "automattic",
+      "jgs",
+      "procifer",
+      "stephdau",
+      "kbrownkd",
+      "bluefuton",
+      "derekspringer",
+      "lschuyler",
+      "andyperdomo",
+      "akismetantispam"
+    ],
+    "donateLink": null
+  }
+}
