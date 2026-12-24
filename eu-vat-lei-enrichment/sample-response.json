@@ -1,0 +1,34 @@
+{
+  "count": 2,
+  "limit": 2,
+  "results": [
+    {
+      "matchType": "candidate",
+      "lei": "506700A0WUD4K8ZW4833",
+      "legalName": "Personalvorsorgestiftung der SAP (Schweiz) AG",
+      "entityStatus": "ACTIVE",
+      "jurisdiction": "CH",
+      "companyRegistryNumber": "CHE109916934",
+      "legalAddress": "Leugenestrasse 6, SAP (Schweiz) AG, 2504, Biel/Bienne, CH-BE, CH",
+      "headquartersAddress": "Leugenestrasse 6, SAP (Schweiz) AG, 2504, Biel/Bienne, CH-BE, CH",
+      "entityCreated": "2002-07-10T00:00:00Z",
+      "leiStatus": "ISSUED",
+      "leiLastUpdated": "2026-05-28T12:07:20Z",
+      "bic": []
+    },
+    {
+      "matchType": "candidate",
+      "lei": "4851005I0OI18GY0DC47",
+      "legalName": "CEMENTNI IZDELKI ZOBEC d.o.o.",
+      "entityStatus": "ACTIVE",
+      "jurisdiction": "SI",
+      "companyRegistryNumber": "2044129000",
+      "legalAddress": "Ljubljanska cesta 043, 1293, \u0160MARJE - SAP, SI",
+      "headquartersAddress": "Ljubljanska cesta 043, 1293, \u0160MARJE - SAP, SI",
+      "entityCreated": "2005-01-31T00:00:00Z",
+      "leiStatus": "ISSUED",
+      "leiLastUpdated": "2026-10-20T00:00:00Z",
+      "bic": []
+    }
+  ]
+}
